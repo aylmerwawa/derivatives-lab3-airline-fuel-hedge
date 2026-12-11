@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+.mplconfig/
+*.pyc
+
+# 课程发放的材料（案例原文有版权），不进公开仓库
+题目/
+
+# 本地编译产物和模拟样本（源文件是 报告.qmd、定价.py）
+报告.pdf
+实践3+*.pdf
+报告.tex
+报告_files/
+/.quarto/
+结果/sim.npz
