@@ -94,16 +94,29 @@ $$
 \end{aligned}
 $$
 
-方案一是一份固定价格为 98 美元的商品互换，方案二是零成本领式组合（买入看涨、卖出看跌），方案三、四是在牛市价差（买入低执行价看涨、卖出高执行价看涨）之外再卖出两倍数量的看跌期权，结构接近海鸥式组合，但下方卖出的看跌期权是两倍杠杆。方案一、三、四还附带一组按季度行使的延期权，持有人是 UMG。@tbl-structure 汇总四个方案。
+方案一是一份固定价格为 98 美元的商品互换，方案二是零成本领式组合（买入看涨、卖出看跌），方案三、四是在牛市价差（买入低执行价看涨、卖出高执行价看涨）之外再卖出两倍数量的看跌期权，结构接近海鸥式组合，但下方卖出的看跌期权是两倍杠杆。方案一、三、四还附带一组按季度行使的延期权，持有人是 UMG。表 \ref{tbl-structure} 汇总四个方案。
 
-| 方案（期限） | 等价组合（Airline 视角） | 保护区间 | Airline 承担的风险 |
-|:--|:--|:--|:--|
-| 方案一\newline 可延期掉期\newline 6–18 个月 | 98 的固定价互换\newline 卖出 4 份延期权 | 98 以上 | 98 以下全额补差\newline 油价高时 UMG 不延期\newline 最短只保 6 个月 |
-| 方案二\newline 零成本区间掉期\newline 24 个月 | 买入 110 看涨\newline 卖出 100 看跌 | 110 以上 | 100 以下全额补差 |
-| 方案三\newline 可延期三区间掉期\newline 12–24 个月 | 买入 85 看涨，卖出 90 看涨\newline 卖出 2 份 73 看跌\newline 卖出 4 份延期权 | 85–90 | 90 以上每月最多收 5\newline 73 以下 2 倍补差 |
-| 方案四\newline 缓冲记忆三区间掉期\newline 12–36 个月 | 买入 80 看涨和缓冲账目\newline 卖出 90 看涨\newline 卖出 2 份 65 看跌\newline 卖出 8 份延期权 | 80–90 | 90 以上每月最多收 10\newline 65 以下 2 倍补差\newline 可先用缓冲抵扣 |
-
-: 四个方案的结构 {#tbl-structure tbl-colwidths="[25,35,12,28]"}
+```{=latex}
+\begin{table}[H]
+\centering
+\captionsetup{labelsep=colon}
+\caption{四个方案的结构}\label{tbl-structure}
+\small\linespread{1.15}\selectfont
+\begin{tabular}{@{}p{0.22\linewidth}p{0.33\linewidth}p{0.10\linewidth}p{0.26\linewidth}@{}}
+\toprule
+方案（期限） & 等价组合（Airline 视角） & 保护区间 & Airline 承担的风险 \\
+\midrule
+方案一 \newline 可延期掉期 \newline 6--18 个月 & 98 的固定价互换 \newline 卖出 4 份延期权 & 98 以上 & 98 以下全额补差 \newline 油价高时 UMG 不延期 \newline 最短只保 6 个月 \\
+\addlinespace[0.9em]
+方案二 \newline 零成本区间掉期 \newline 24 个月 & 买入 110 看涨 \newline 卖出 100 看跌 & 110 以上 & 100 以下全额补差 \\
+\addlinespace[0.9em]
+方案三 \newline 可延期三区间掉期 \newline 12--24 个月 & 买入 85 看涨，卖出 90 看涨 \newline 卖出 2 份 73 看跌 \newline 卖出 4 份延期权 & 85--90 & 90 以上每月最多收 5 \newline 73 以下 2 倍补差 \\
+\addlinespace[0.9em]
+方案四 \newline 缓冲记忆三区间掉期 \newline 12--36 个月 & 买入 80 看涨和缓冲账目 \newline 卖出 90 看涨 \newline 卖出 2 份 65 看跌 \newline 卖出 8 份延期权 & 80--90 & 90 以上每月最多收 10 \newline 65 以下 2 倍补差 \newline 可先用缓冲抵扣 \\
+\bottomrule
+\end{tabular}
+\end{table}
+```
 
 @fig-payoff 左图是每月结算额，右图是套保后每桶的实际成本（月均价减去结算额）。
 
