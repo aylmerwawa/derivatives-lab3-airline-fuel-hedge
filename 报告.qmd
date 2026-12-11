@@ -70,7 +70,7 @@ format:
 
 # 引言 {.unnumbered}
 
-2008 年 7 月 3 日，WTI（West Texas Intermediate，美国西得克萨斯中质原油）价格为 110.87 美元/桶，Airline 航空公司首席财务官李芳需要在次日的董事局会议上比较投资银行 UMG 提出的四个燃油套期保值方案，并给出建议。案例正文没有单列思考题，但提出了四个问题：
+2008 年 7 月 3 日，WTI（West Texas Intermediate，美国西得克萨斯中质原油）价格为 110.87 美元/桶，Airline 航空公司首席财务官李芳需要在次日的董事局会议上比较投资银行 UMG 提出的四个燃油套期保值方案，并给出建议。案例正文提出了四个问题：
 
 1. 四个方案各自是什么结构，Airline 应该选哪一个（案例 p8）；
 2. 与买 NYMEX（New York Mercantile Exchange，纽约商业交易所）原油期货、买原油看涨期权相比，有没有更好的场外（OTC，over-the-counter）方案（p8）；
